@@ -3,7 +3,7 @@
 # Pantaila-argazkiak
 
 **ATAK-CIV 4.6.0.5, atak-eu plugina kargatuta.**<br>
-Tresnen izenak (Bloodhound, Geofence, Data Packages, Quick Pic…) nahita uzten dira ingelesez: ikusi
+Tresnen izenak (Bloodhound, Geofence, Data Packages, Quick Pic, Rubber Sheet…) nahita uzten dira ingelesez: ikusi
 [glosarioa](../GLOSARIO.md).
 
 [← Itzuli READMEra](../README.md)
