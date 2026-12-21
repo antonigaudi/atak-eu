@@ -8,7 +8,7 @@ Deskribapenak, ezarpenak, abisuak eta elkarrizketa-koadroak euskaraz. Bloodhound
 Euskara · [🇬🇧 English](README.en.md)
 
 ![Lizentzia: GPL-3.0](https://img.shields.io/badge/lizentzia-GPL--3.0--or--later-blue?style=for-the-badge)
-![Egoera: ATAKen probatzeko](https://img.shields.io/badge/egoera-probatzeko-orange?style=for-the-badge)
+![Egoera: ATAK 4.6-n probatua](https://img.shields.io/badge/egoera-ATAK_4.6--n_probatua-2ea44f?style=for-the-badge)
 
 ![ATAK-CIV 4.6](https://img.shields.io/badge/ATAK--CIV-4.6-6b7d2b?style=flat-square)
 ![Itzulitako testuak](https://img.shields.io/badge/testuak-3878-555?style=flat-square)
@@ -86,8 +86,6 @@ hutsune berdinak (`%s`, `%1$d`…) ez baditu edo ingelesezko testu bera bi modut
 
 ## Mugak
 
-- **Oraindik ez da ATAKen probatu.** Kodea atak-es-ena da, eta hura probatuta dago, baina baliteke euskarazko
-  itzulpenean testu batzuk ez sartzea edo testuinguruan gaizki irakurtzea.
 - **Mezu gainerakorrak (toast-ak)** Androidek marrazten ditu 11. bertsiotik aurrera, ATAKetik kanpo, eta ez dira itzultzen.
 - **Maparen barruan marrazten dena** ez da itzultzen.
 - **ATAK-CIV 4.6.0.5** bertsiorako bakarrik. Beste bertsio batzuekin, testu berriak ingelesez geratzen dira.
