@@ -14,7 +14,11 @@ Euskara · [🇬🇧 English](README.en.md)
 ![Itzulitako testuak](https://img.shields.io/badge/testuak-3878-555?style=flat-square)
 ![Gradle gabe](https://img.shields.io/badge/konpilatu-Gradle_gabe-555?style=flat-square)
 
-[Glosarioa](GLOSARIO.md) · [Nola dabilen](#nola-dabilen) · [Konpilatu](#konpilatu) · [Mugak](#mugak)
+[Pantaila-argazkiak](docs/CAPTURAS.md) · [Glosarioa](GLOSARIO.md) · [Nola dabilen](#nola-dabilen) · [Konpilatu](#konpilatu) · [Mugak](#mugak)
+
+<img src="docs/img/capturas/ajustes-bloodhound.png" width="100%" alt="ATAK-CIVeko Bloodhound ezarpenak euskaraz, atak-eu pluginarekin">
+
+<img src="docs/img/capturas/menu-herramientas.jpg" width="100%" alt="ATAK-CIVen tresnen menua euskaraz">
 
 </div>
 
