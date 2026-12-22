@@ -1767,7 +1767,7 @@
   },
   "callforfire_text28": {
    "en": "\nLaser Code: ",
-   "es": " Código láser: ",
+   "es": "\nCódigo láser: ",
    "eu": "\nLaser-kodea: "
   },
   "callforfire_text3": {
@@ -5452,8 +5452,8 @@
   },
   "gain": {
    "en": "Gain: ",
-   "es": "Ganancia: ",
-   "eu": "Irabazia: "
+   "es": "Subida: ",
+   "eu": "Igoera: "
   },
   "gain_1": {
    "en": "Gain",
@@ -5462,8 +5462,8 @@
   },
   "gain_2": {
    "en": "Gain:",
-   "es": "Ganancia:",
-   "eu": "Irabazia:"
+   "es": "Subida:",
+   "eu": "Igoera:"
   },
   "gallery_no_items": {
    "en": "No files in gallery…",
@@ -7977,8 +7977,8 @@
   },
   "loss_2": {
    "en": "Loss:",
-   "es": "Pérdida:",
-   "eu": "Galera:"
+   "es": "Bajada:",
+   "eu": "Jaitsiera:"
   },
   "low": {
    "en": "Low",
@@ -8283,7 +8283,7 @@
   "mils_full": {
    "en": "Mils",
    "es": "Milésimas",
-   "eu": "Milaren"
+   "eu": "Milarenak"
   },
   "min_1": {
    "en": "Min",
@@ -9452,7 +9452,7 @@
   },
   "munitions_text6": {
    "en": "Munitions:\n",
-   "es": "Municiones: ",
+   "es": "Municiones:\n",
    "eu": "Munizioak:\n"
   },
   "must_select_emergency_type": {
@@ -15047,7 +15047,7 @@
   },
   "readout_text3": {
    "en": "Ordnance Requested: \n",
-   "es": "Munición solicitada:  ",
+   "es": "Munición solicitada: \n",
    "eu": "Eskatutako munizioa: \n"
   },
   "really_quit_msg": {
@@ -19685,7 +19685,7 @@
    ],
    "es": [
     "Usuarios TAK",
-    "Aliados",
+    "Aliado",
     "Hostiles",
     "Personalizado",
     "Todos"
@@ -19695,7 +19695,7 @@
     "Adiskidea",
     "Etsaia",
     "Pertsonalizatua",
-    "Denak"
+    "Guztiak"
    ]
   },
   "geofence_triggers": {
@@ -19706,12 +19706,12 @@
    ],
    "es": [
     "Entrada",
-    "Salida",
-    "Ambas"
+    "Salir",
+    "Ambos"
    ],
    "eu": [
     "Sarrera",
-    "Irteera",
+    "Irten",
     "Biak"
    ]
   },
@@ -20018,7 +20018,7 @@
     "Continua",
     "Interrumpida",
     "No estándar",
-    "Ninguna"
+    "Ninguno"
    ],
    "eu": [
     "Jarraitua",
@@ -20166,8 +20166,8 @@
     "Infanteria mekanizatua",
     "Metrailadore-posizioa",
     "Mortero-posizioa",
-    "Langileak agerian",
-    "Langileak zuhaitz-lerroan",
+    "Pertsonala agerian",
+    "Pertsonala zuhaitz-lerroan",
     "Frankotiratzailea",
     "Pertsonalizatua"
    ]
@@ -20187,5 +20187,14 @@
   "%dm %ds ago": "duela %dm %ds",
   "%ds ago": "duela %ds",
   "Adjust Toolbar Preferences": "Doitu tresna-barraren hobespenak"
- }
+ },
+ "preferidos": [
+  "title",
+  "title2",
+  "import_manager",
+  "elevation_tools_title",
+  "video_player_title",
+  "mission_package_name",
+  "civ_fire_tools_title"
+ ]
 }
